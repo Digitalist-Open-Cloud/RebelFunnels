@@ -1,11 +1,11 @@
 {
     "name": "RebelFunnels",
     "description": "See how many visits get through the steps of a funnel, and where they leave.",
-    "version": "5.1.1",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "php": ">=7.4.0",
-        "matomo": ">=5.14.1,<6.0.0-b1"
+        "php": ">=8.1.0",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1"
     },
     "authors": [
         {
