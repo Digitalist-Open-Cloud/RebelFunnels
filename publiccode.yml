@@ -1,0 +1,44 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Funnels"
+url: "https://github.com/Digitalist-Open-Cloud/RebelFunnels"
+platforms:
+  - web
+categories:
+  - data-analytics
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Funnels for Matomo: see how many visits get through a list of steps in order, and where they leave."
+    longDescription: |
+      Rebel Funnels is a plugin for Matomo. A funnel has 2 to 10 steps, and a step is reached
+      by a page view, an event, a download, an outlink, a site search or a goal conversion
+      that matches its rules. Funnels are counted from the data Matomo already has, so they
+      need no tracking changes and show the past as far back as Matomo archives reports again.
+    features:
+      - "Funnels of 2 to 10 steps"
+      - "Steps matched on pages, events, downloads, outlinks, searches and goals"
+      - "Shows where visits leave the funnel"
+      - "Revenue for steps that are conversions"
+      - "Counts past data without tracking changes"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
