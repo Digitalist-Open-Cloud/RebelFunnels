@@ -23,6 +23,7 @@ jobs:
         uses: Digitalist-Open-Cloud/Matomo-github-action-tests@main
         with:
           plugin-name: 'RebelFunnels'
+          setup-script: 'tests/ci/other-plugins.sh'
           php-version: ${{ matrix.php }}
           test-type: 'PluginTests'
           mysql-engine: 'Mariadb'
